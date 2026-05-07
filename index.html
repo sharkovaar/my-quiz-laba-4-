@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--Шаркова Арина 25ВП1 ЛР4 Вариант 27-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Пестициды и удобрения</title>
+     <link rel="icon" href="data:;base64, iVBORw0KGo=">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/js.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>
+        Предмет: Экология<br>
+        Тестирование: Пестициды и химические удобрения<br>
+        Шаркова Арина 25ВП1 Вариант 27
+    </h1>
+    
+    <div id="start-screen">
+        <p>На выполнение теста у вас есть 5 минут.</p>
+        <button type="button" onclick="startQuiz()">Начать тест</button>
+    </div>
+
+    <div id="quiz-container">
+        <div id="timer">Оставшееся время: <span id="time">05:00</span></div>
+
+        <form id="quiz-form">
+            <div class="question">
+                <p>1. Какое вещество используют для борьбы с сорняками?</p>
+                <label><input type="radio" name="q1" value="Гербициды"> Гербициды</label><br>
+                <label><input type="radio" name="q1" value="Фунгициды"> Фунгициды</label><br>
+                <label><input type="radio" name="q1" value="Инсектициды"> Инсектициды</label><br>
+                <label><input type="radio" name="q1" value="Зооциды"> Зооциды</label>
+            </div>
+
+            <div class="question">
+                <p>2. Какой элемент является основным в азотных удобрениях?</p>
+                <label><input type="radio" name="q2" value="Азот"> Азот</label><br>
+                <label><input type="radio" name="q2" value="Фосфор"> Фосфор</label><br>
+                <label><input type="radio" name="q2" value="Калий"> Калий</label><br>
+                <label><input type="radio" name="q2" value="Магний"> Магний</label>
+            </div>
+
+            <div class="question">
+                <p>3. Выберите негативные последствия избытка удобрений (несколько):</p>
+                <label><input type="checkbox" name="q3" value="Загрязнение вод"> Загрязнение подземных вод</label><br>
+                <label><input type="checkbox" name="q3" value="Накопление нитратов"> Накопление нитратов в овощах</label><br>
+                <label><input type="checkbox" name="q3" value="Рост сорняков"> Мгновенное исчезновение вредителей</label><br>
+                <label><input type="checkbox" name="q3" value="Стерилизация"> Стерилизация почвы</label>
+            </div>
+
+            <div class="question">
+                <p>4. Какие из перечисленных веществ относятся к пестицидам?</p>
+                <label><input type="checkbox" name="q4" value="Акарициды"> Акарициды</label><br>
+                <label><input type="checkbox" name="q4" value="Родентициды"> Родентициды</label><br>
+                <label><input type="checkbox" name="q4" value="Мел"> Обычный мел</label><br>
+                <label><input type="checkbox" name="q4" value="Торф"> Чистый торф</label>
+            </div>
+
+            <div class="question">
+                <p>5. Процесс накопления химикатов в организмах высших трофических уровней:</p>
+                <select name="q5">
+                    <option value="">--Выберите ответ--</option>
+                    <option value="Биоаккумуляция">Биоаккумуляция</option>
+                    <option value="Фотосинтез">Фотосинтез</option>
+                    <option value="Испарение">Испарение</option>
+                    <option value="Диффузия">Диффузия</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <p>6. Главный источник фосфорных удобрений:</p>
+                <select name="q6">
+                    <option value="">--Выберите ответ--</option>
+                    <option value="Апатиты">Апатиты и фосфориты</option>
+                    <option value="Воздух">Атмосферный воздух</option>
+                    <option value="Древесина">Древесная зола</option>
+                    <option value="Известняк">Известняк</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <p>7. Как называются удобрения животного или растительного происхождения?</p>
+                <input type="text" name="q7" placeholder="Ваш ответ...">
+            </div>
+
+            <div class="question">
+                <p>8. Ядовитые вещества для уничтожения вредных насекомых:</p>
+                <input type="text" name="q8" placeholder="Ваш ответ...">
+            </div>
+
+            <button type="button" id="submit-btn" onclick="finishQuiz()">Завершить тест</button>
+        </form>
+    </div> 
+
+    <div id="result-area">
+        <h2>Результаты теста</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>N</th>
+                    <th>Вопрос</th>
+                    <th>Ваш ответ</th>
+                    <th>Правильный ответ</th>
+                    <th>Баллы</th>
+                </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+        </table>
+        <p id="total-score" style="font-weight: bold; font-size: 1.2em;"></p>
+        <button onclick="location.reload()">Пройти тест заново</button>
+    </div>
+</div>
+
+</body>
+</html>
